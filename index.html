@@ -1,140 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Darshika Tech World — Lead Solutions. We build fast, accessible websites and end-to-end lead funnels that grow your business." />
-    <title>Darshika Tech World — Lead Solutions</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <header class="site-header" role="banner">
-      <div class="container header-inner">
-        <a class="brand" href="#">Darshika Tech World</a>
-        <nav class="nav" aria-label="Primary">
-          <ul class="nav-list">
-            <li><a href="#features">Solutions</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#testimonials">Clients</a></li>
-          </ul>
-        </nav>
-        <a class="button button--ghost" href="#cta">Contact Us</a>
-      </div>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Calculator -Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <main id="main-content">
-      <section class="hero" id="home" aria-label="Hero">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <h1>Darshika Tech World — Lead Solutions</h1>
-            <p>We design fast, accessible websites and end‑to‑end funnels that turn clicks into qualified leads. Strategy, content, and clean execution — all in one place.</p>
-            <div class="hero-actions">
-              <a class="button" href="#cta">Get a Free Consultation</a>
-              <a class="button button--ghost" href="#features">Explore Solutions</a>
-            </div>
-          </div>
-          <div class="hero-visual" role="img" aria-label="Abstract colorful shapes">
-            <img src="https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2?q=80&w=1400&auto=format&fit=crop" alt="Abstract background" />
-          </div>
-        </div>
-      </section>
+  <div class="calculator">
+    <div id="display" class="display">0</div>
+    <div class="buttons">
+      <button class="clear" onclick="clearDisplay()">C</button>
+      <button onclick="append('/')">÷</button>
+      <button onclick="append('*')">×</button>
+      <button onclick="append('7')">7</button>
+      <button onclick="append('8')">8</button>
+      <button onclick="append('9')">9</button>
+      <button onclick="append('-')">−</button>
+      <button onclick="append('4')">4</button>
+      <button onclick="append('5')">5</button>
+      <button onclick="append('6')">6</button>
+      <button onclick="append('+')">+</button>
+      <button onclick="append('1')">1</button>
+      <button onclick="append('2')">2</button>
+      <button onclick="append('3')">3</button>
+      <button onclick="append('0')">0</button>
+      <button onclick="append('.')">.</button>
+      <button class="equal" onclick="calculate()">=</button>
+    </div>
+  </div>
 
-      <section class="features section" id="features" aria-label="Solutions">
-        <div class="container">
-          <h2 class="section-title">Solutions that drive qualified leads</h2>
-          <div class="feature-grid">
-            <article class="card">
-              <h3>Custom Landing Pages</h3>
-              <p>High‑converting, fast, and responsive pages built with clean, semantic HTML & CSS.</p>
-            </article>
-            <article class="card">
-              <h3>SEO & Content</h3>
-              <p>On‑page SEO and compelling copy that attracts the right audience to your offer.</p>
-            </article>
-            <article class="card">
-              <h3>Analytics & Tracking</h3>
-              <p>Event tracking and dashboards so you can measure, learn, and optimize.</p>
-            </article>
-            <article class="card">
-              <h3>Automation & CRM</h3>
-              <p>Integrations with forms, email, and CRM to capture and nurture every lead.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="about section" id="about" aria-label="About">
-        <div class="container two-col">
-          <div>
-            <h2 class="section-title">We help you attract and convert high‑intent customers</h2>
-            <p>From strategy to launch, we build performant websites and lead funnels. Clean design, accessible code, and data‑driven decisions tailored to your goals.</p>
-            <ul class="checklist">
-              <li>Data‑driven strategy</li>
-              <li>Fast, accessible websites</li>
-              <li>End‑to‑end lead funnels</li>
-            </ul>
-          </div>
-          <div class="illustration">
-            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Laptop on a desk" />
-          </div>
-        </div>
-      </section>
-
-      <section class="testimonials section" id="testimonials" aria-label="Client results">
-        <div class="container">
-          <h2 class="section-title">Client results</h2>
-          <div class="testimonial-grid">
-            <figure class="testimonial">
-              <blockquote>
-                "This helped me finally understand how to make things align correctly."
-              </blockquote>
-              <figcaption>— Alex</figcaption>
-            </figure>
-            <figure class="testimonial">
-              <blockquote>
-                "Great starting point. I learned Grid and Flex without frameworks."
-              </blockquote>
-              <figcaption>— Priya</figcaption>
-            </figure>
-            <figure class="testimonial">
-              <blockquote>
-                "Clean and responsive out of the box. Easy to customize."
-              </blockquote>
-              <figcaption>— Mateo</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="cta section" id="cta" aria-label="Call to action">
-        <div class="container cta-inner">
-          <h2>Ready to grow with lead solutions?</h2>
-          <p>Partner with Darshika Tech World to design, launch, and optimize your customer acquisition.</p>
-          <a class="button" href="#home">Talk to Us</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer" role="contentinfo">
-      <div class="container footer-inner">
-        <p>© <span id="year"></span> Darshika Tech World — Lead Solutions. All rights reserved.</p>
-        <ul class="footer-links">
-          <li><a href="#">Privacy</a></li>
-          <li><a href="#">Terms</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
-    </footer>
-
-    <script>
-      const yearElement = document.getElementById('year');
-      if (yearElement) yearElement.textContent = new Date().getFullYear();
-    </script>
-  </body>
-  </html>
-
-
+  <script src="script.js"></script>
+</body>
+</html>
